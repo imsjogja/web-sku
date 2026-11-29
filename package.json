@@ -1,0 +1,5 @@
+{
+  "name": "solusi-kode-utama",
+  "private": true,
+  "scripts": { "dev": "python3 scripts/preview.py" }
+}

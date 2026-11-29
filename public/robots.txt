@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sku-id.net/sitemap.xml
